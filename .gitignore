@@ -42,8 +42,8 @@ lerna-debug.log*
 .env.production.local
 .env.local
 
-# temp directory
-.temp
+# Local package bundle (yarn package / deploy)
+.bundle
 .tmp
 
 # Runtime data
@@ -54,3 +54,11 @@ pids
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+
+# IaC (Terraform / OpenTofu) — plugin/module cache (local; from init)
+infra/.terraform/
+
+# IaC — state files (use a remote backend for teams/production)
+infra/terraform.tfstate
+infra/terraform.tfstate.backup

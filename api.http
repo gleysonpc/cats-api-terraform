@@ -1,5 +1,8 @@
+@baseUrl = http://localhost:3000
+@remoteUrl = https://ids495vbb9.execute-api.us-east-1.amazonaws.com
+
 ### Get
-GET http://localhost:3000/
+GET {{remoteUrl}}/api
 
 ### Get cats
-GET http://localhost:3000/cats
+GET {{remoteUrl}}/api/cats
