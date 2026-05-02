@@ -1,0 +1,5 @@
+### Get
+GET http://localhost:3000/
+
+### Get cats
+GET http://localhost:3000/cats
